@@ -1,0 +1,519 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+}
+
+.header {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 48px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.header .nav {
+  max-width: 550px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.header .nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 350px;
+  width: 100%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  list-style: none;
+}
+.header .nav ul li {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: 1.5px;
+  color: #242A45;
+}
+.header .nav button {
+  padding-left: 34px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 11px;
+  background-color: #FA5959;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: 1.5px;
+  border: 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+@media only screen and (max-width: 740px) {
+  .header .nav {
+    margin: 0 auto;
+    width: 100px;
+    gap: 360px;
+  }
+  .header .nav ul {
+    display: block;
+    display: none;
+  }
+}
+@media only screen and (max-width: 1145px) {
+  .main {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+    row-gap: 100px;
+  }
+  .main text .btn {
+    text-align: center;
+    margin: 0 auto;
+  }
+}
+@media only screen and (max-width: 663px) {
+  .main .bg img {
+    width: 350px;
+  }
+}
+@media only screen and (max-width: 459px) {
+  .section .content {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 1167px) {
+  .sekshn {
+    width: 500px;
+    display: block;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    margin: 0 auto;
+    text-align: center;
+  }
+}
+@media only screen and (max-width: 577px) {
+  .sekshn {
+    width: 500px;
+    display: block;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .sekshn .bg-img img {
+    width: 360px;
+    padding-right: 15px;
+  }
+}
+@media only screen and (max-width: 941px) {
+  .cards {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    row-gap: 50px;
+  }
+}
+.main {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 180px;
+  padding-left: 15px;
+  padding-right: 15px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.main .text h1 {
+  max-width: 540px;
+  width: 100%;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 52px;
+  color: #242A45;
+}
+.main .text p {
+  max-width: 540px;
+  width: 100%;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #242A45;
+  margin-top: 24px;
+  opacity: 50%;
+}
+.main .text .btn {
+  max-width: 343px;
+  width: 100%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 32px;
+}
+.main .text .btn button {
+  padding: 10px 24px;
+  background-color: #5267DF;
+  border: 0;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 28px;
+  letter-spacing: 0.25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.main .text .btn .btns {
+  background-color: #F7F7F7;
+  color: black;
+  cursor: pointer;
+}
+
+.section {
+  max-width: 540px;
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 175px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.section h3 {
+  text-align: center;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 52px;
+  letter-spacing: -0.1px;
+  color: #242A45;
+}
+.section h6 {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #242A45;
+  margin-top: 16px;
+  opacity: 50%;
+  text-align: center;
+}
+.section .content {
+  max-width: 730px;
+  width: 100%;
+  margin: 0 auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 77px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.section .content .easy {
+  color: #242A45;
+}
+
+.sekshn {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-top: 77px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 125px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.sekshn .more {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.sekshn .more h3 {
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 52px;
+  letter-spacing: -0.1px;
+  color: #242A45;
+}
+.sekshn .more p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #242A45;
+  opacity: 50%;
+  margin-top: 16px;
+}
+.sekshn .more button {
+  margin-top: 32px;
+  padding: 10px 24px;
+  background-color: #5267DF;
+  border: 0;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 28px;
+  letter-spacing: 0.25px;
+  cursor: pointer;
+}
+
+.banner {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 238px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.banner h2 {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 52px;
+  letter-spacing: -0.1px;
+  text-align: center;
+}
+.banner p {
+  margin: 0 auto;
+  max-width: 540px;
+  width: 100%;
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #242A45;
+  margin-top: 16px;
+  opacity: 50%;
+}
+
+.cards {
+  max-width: 911px;
+  width: 100%;
+  margin: 0 auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-top: 80px;
+}
+.cards .card {
+  background-color: #F8F9FD;
+  max-width: 290px;
+  height: 375px;
+  width: 100%;
+  border-radius: 15px;
+  text-align: center;
+}
+.cards .card .chrome {
+  padding-top: 49px;
+}
+.cards .card h5 {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0.25px;
+  text-align: center;
+  color: #242A45;
+  padding-top: 32px;
+}
+.cards .card p {
+  font-family: Rubik;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: #242A45;
+  opacity: 50%;
+  padding-top: 6px;
+}
+.cards .card .nuqta {
+  margin-top: 32px;
+}
+.cards .card button {
+  padding: 10px 35px;
+  background-color: #5267DF;
+  border: 0;
+  border-radius: 5px;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 28px;
+  letter-spacing: 0.25px;
+  text-align: center;
+  color: #FFFFFF;
+  margin-top: 24px;
+}
+
+.foter {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  background-size: cover;
+  background-color: #5267DF;
+  height: 360px;
+  margin-top: 150px;
+  text-align: center;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.foter p {
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 40px;
+  letter-spacing: 5px;
+  text-align: center;
+  color: #FFFFFF;
+  padding-top: 58px;
+}
+.foter h3 {
+  max-width: 408px;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+  padding-top: 24px;
+  font-family: Rubik;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.1px;
+  text-align: center;
+  color: #FFFFFF;
+}
+.foter .foter-content input {
+  padding-left: 20px;
+  padding-top: 10px;
+  padding-right: 114px;
+  padding-bottom: 10px;
+  color: black;
+  margin-top: 36px;
+  border-radius: 5px;
+  border: none;
+}
+
+.header1 {
+  max-width: 1440px;
+  padding: 0px 10px;
+  height: 88px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background-color: #242A45;
+}
+.header1 .nav {
+  max-width: 550px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.header1 .nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  max-width: 350px;
+  width: 100%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  list-style: none;
+}
+.header1 .nav ul li {
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: 1.5px;
+  color: #FFFFFF;
+}
+.header1 .nav button {
+  padding-left: 34px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 11px;
+  background-color: #FA5959;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: 1.5px;
+  border: 0;
+  cursor: pointer;
+  border-radius: 5px;
+}
